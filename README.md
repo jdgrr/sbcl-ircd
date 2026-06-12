@@ -1,6 +1,6 @@
 # sbcl-ircd
 
-Small IRC daemon for SBCL. It uses one reader thread per connection and a shared writer pool for lock-free async output. The target is about 1000 concurrent clients, not C10k.
+Small IRC daemon written in Common Lisp. It uses one reader thread per connection and a shared writer pool for lock-free async output. The target is about 1000 concurrent clients, not C10k.
 
 ## Features
 
